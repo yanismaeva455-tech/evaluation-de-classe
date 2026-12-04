@@ -5,7 +5,3 @@ services:
     container_name: taches-web
     ports:
       - "8080:80"
-# Fichier .dockerignore
-.git
-.github
-tests
